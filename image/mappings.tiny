@@ -1,0 +1,322 @@
+tiny	2	0	intermediary	named
+c	aab	net/minecraft/src/KeyBinding
+c	aae	net/minecraft/src/MovementInput
+	f	Z	WM	jump
+	f	Z	WN	sneak
+	m	(IZ)V	f	checkKeyForMovementInput
+	m	(Lade;)V	f	updatePlayerMoveState
+	m	()V	jR	resetKeyState
+c	aag	net/minecraft/src/ScaledResolution
+	f	I	WS	scaledWidth
+	f	I	WT	scaledHeight
+	m	(Lzz;II)V	<init>	
+		p	2	integer2	w
+		p	3	integer3	h
+	m	()I	jT	getScaledWidth
+	m	()I	jU	getScaledHeight
+c	aau	aau
+	f	F	Yc	renderPartialTicks
+c	aby	net/minecraft/src/Entity
+	f	Z	aaf	inWater
+	f	D	vf	prevPosX
+	f	D	vg	prevPosY
+	f	Z	vk	isDead
+	f	F	ZA	width
+	f	F	ZB	height
+	f	Lasd;	Zc	boundingBox
+	f	D	ZG	lastTickPosX
+	f	D	ZH	lastTickPosY
+	f	D	Zi	prevPosZ
+	f	D	ZI	lastTickPosZ
+	f	D	Zj	posX
+	f	D	Zk	posY
+	f	D	Zl	posZ
+	f	D	Zm	motionX
+	f	D	Zn	motionY
+	f	D	Zo	motionZ
+	f	F	Zp	rotationYaw
+	f	F	Zq	rotationPitch
+	f	Z	Zt	onGround
+	f	F	Zz	yOffset
+	m	(DDD)V	b	setPosition
+	m	(DDDFF)V	b	setLocationAndAngles
+	m	()F	kA	getEyeHeight
+	m	()Z	kD	canBeCollidedWith
+	m	()Z	kH	isEntityAlive
+	m	()F	kN	getCollisionBorderSize
+	m	()Z	ky	isInWater
+	m	(Laby;)F	p	getDistanceToEntity
+	m	(F)Lasy;	W	getPosition
+		p	1	float1	scale
+	m	(F)Lasy;	X	getLook
+c	aca	net/minecraft/src/EntityAnimal
+c	acb	net/minecraft/src/EntityArrow
+	f	Lacv;	aar	owner
+	f	Z	aax	inGround
+c	acg	net/minecraft/src/EntityClientPlayerMP
+	f	Laok;	rR	sendQueue
+c	aci	net/minecraft/src/EntityCreature
+c	acv	net/minecraft/src/EntityLiving
+	f	I	abY	health
+	f	Z	acB	isJumping
+	f	F	acL	moveStrafing
+	f	F	acO	moveSpeed
+	f	F	WK	moveForward
+	m	(DF)Lasw;	a	rayTrace
+	m	(FF)V	h	moveEntityWithHeading
+	m	()V	kX	onLivingUpdate
+	m	()V	li	updatePlayerActionState
+	m	()V	lW	jump
+c	acy	net/minecraft/src/EntityMob
+c	ade	net/minecraft/src/EntityPlayer
+	f	Laey;	adC	inventory
+	f	Ljava/lang/String;	rP	username
+	m	(Laby;)V	C	attackTargetEntityWithCurrentItem
+	m	()V	lt	swingItem
+c	adf	net/minecraft/src/EntityPlayerSP
+	f	Laae;	aei	movementInput
+	f	Lnet/minecraft/client/Minecraft;	sd	mc
+c	aey	net/minecraft/src/InventoryPlayer
+	f	[Lakj;	aga	mainInventory
+	f	[Lakj;	agb	armorInventory
+	f	I	agc	currentItem
+	f	Lade;	agd	player
+	f	Z	age	inventoryChanged
+	f	Lakj;	xC	itemStack
+	m	()Lakj;	ng	getCurrentItem
+c	afe	net/minecraft/src/Item
+	f	[Lafe;	agg	itemsList
+	f	Lafe;	agn	bow
+	f	I	alA	shiftedIndex
+c	akj	net/minecraft/src/ItemStack
+	f	I	alA	itemID
+c	aok	net/minecraft/src/NetClientHandler
+	f	Laop;	aEH	netManager
+	m	(Laot;)V	a	quitWithPacket
+	m	(Laot;)V	b	addToSendQueue
+c	aom	net/minecraft/src/NetHandler
+c	aop	net/minecraft/src/NetworkManager
+c	aot	net/minecraft/src/Packet
+c	ape	net/minecraft/src/Packet10Flying
+c	apj	net/minecraft/src/Packet13PlayerLookMove
+c	asd	net/minecraft/src/AxisAlignedBB
+	f	D	mE	minX
+	f	D	mF	minY
+	f	D	mG	minZ
+	f	D	mH	maxX
+	f	D	mI	maxY
+	f	D	mJ	maxZ
+	m	(DDDDDD)Lasd;	d	getBoundingBox
+	m	(DDDDDD)Lasd;	e	getBoundingBoxFromPool
+	m	(Lasy;Lasy;)Lasw;	e	calculateIntercept
+	m	(Lasy;)Z	f	isVecInside
+	m	(DDD)Lasd;	q	addCoord
+	m	(DDD)Lasd;	r	expand
+	m	(DDD)Lasd;	s	contract
+	m	(DDD)Lasd;	u	offset
+c	asu	net/minecraft/src/MathHelper
+	m	(F)F	aq	sin
+	m	(F)F	ar	cos
+	m	(F)F	au	abs
+	m	(D)F	e	sqrt_double
+c	asw	net/minecraft/src/MovingObjectPosition
+	f	Lasy;	aJc	hitVec
+c	asy	net/minecraft/src/Vec3D
+	f	D	aJh	xCoord
+	f	D	aJi	yCoord
+	f	D	aJj	zCoord
+	m	(DDD)Lasy;	B	addVector
+	m	(Lasy;)D	m	distanceTo
+	m	(DDD)Lasy;	z	createVector
+c	atd	net/minecraft/src/IBlockAccess
+	m	(III)I	P	getBlockId
+	m	(III)I	Q	getBlockMetadata
+	m	(III)F	S	getLightBrightness
+c	ate	net/minecraft/src/IChunkProvider
+	m	(Late;II)V	a	populate
+	m	(ZLass;)Z	a	saveChunks
+	m	()Ljava/lang/String;	cC	makeString
+	m	(II)Z	m	chunkExists
+c	atj	net/minecraft/src/World
+	f	Latn;	aJI	worldProvider
+	f	Ljava/util/List;	aJZ	loadedEntityList
+	f	Late;	aKs	chunkProvider
+	m	(Lade;IIII)V	a	onBlockHit
+	m	(Lasy;Lasy;ZZ)Lasw;	a	rayTraceBlocks_do_do
+	m	(Laby;Lasd;)Ljava/util/List;	b	getEntitiesWithinAABBExcludingEntity
+	m	(Lasy;Lasy;Z)Lasw;	b	rayTraceBlocks_do
+	m	(Lasy;Lasy;)Lasw;	f	rayTraceBlocks
+	m	(II)Z	m	chunkExists
+	m	()Late;	wb	getIChunkProvider
+c	atn	net/minecraft/src/WorldProvider
+	f	[F	aCv	lightBrightnessTable
+c	aud	net/minecraft/src/Chunk
+	f	I	ady	zPosition
+	f	I	sL	xPosition
+	m	(III)I	aA	getBlockID
+	m	(III)I	Q	getBlockMetadata
+c	auf	net/minecraft/src/ChunkProviderUClass2
+	f	Ljava/util/List;	aMc	chunkListing
+c	auh	net/minecraft/src/ChunkProviderGenerate
+c	bz	net/minecraft/src/RuBetaUTextureManager
+	m	(Ljava/lang/String;)Ljava/awt/image/BufferedImage;	G	readTextureByPath
+c	cf	net/minecraft/src/Block
+	f	[Lcf;	dF	blocksList
+	f	[Z	dH	opaqueCubeLookup
+	f	I	mB	blockID
+	f	Ljc;	mC	blockMaterial
+	f	D	mE	minX
+	f	D	mF	minY
+	f	D	mG	minZ
+	f	D	mH	maxX
+	f	D	mI	maxY
+	f	D	mJ	maxZ
+	m	(Latd;IIII)Z	a	shouldSideBeRendered
+	m	()Z	aT	isOpaqueCube
+	m	()I	aX	getRenderBlockPass
+	m	(Latj;III)Lasd;	c	getCollisionBoundingBoxFromPool
+c	em	net/minecraft/src/BlockFluid
+c	ha	net/minecraft/src/BlockSnow
+c	jc	net/minecraft/src/Material
+c	jn	net/minecraft/src/PlayerController
+	f	Lnet/minecraft/client/Minecraft;	sd	mc
+	m	(Lade;Laby;)V	b	attackEntity
+	m	(IIII)V	d	clickBlock
+	m	()F	dC	getBlockReachDistance
+	m	(IIII)Z	e	sendBlockRemoved
+	m	(IIII)V	f	sendBlockRemoving
+	m	(F)V	j	setPartialTime
+c	jp	net/minecraft/src/PlayerControllerMP
+c	jq	net/minecraft/src/PlayerControllerSP
+c	jw	net/minecraft/src/Gui
+	m	(Lxc;Ljava/lang/String;III)V	a	drawCenteredString
+	m	(Lxc;Ljava/lang/String;III)V	b	drawString
+	m	(IIIIII)V	c	drawTexturedModalRect
+	m	(IIIII)V	d	drawRect
+	m	(IIII)V	g	drawHorizontalLine
+	m	(IIII)V	h	drawVerticalLine
+c	jy	net/minecraft/src/GuiButton
+	f	I	id	id
+	m	(II)V	s	mouseReleased
+c	jz	net/minecraft/src/RuBetaUGuiIconButton
+c	kd	net/minecraft/src/GuiIngame
+	f	Laag;	sC	scaledResolution
+	f	Lnet/minecraft/client/Minecraft;	sd	mc
+	m	(FZII)V	a	renderGameOverlay
+	m	(Ljava/lang/String;I)V	e	drawBoxedStringAt
+	m	(Ljava/lang/String;)V	Q	addChatMessage
+c	kh	net/minecraft/src/GuiScreen
+	f	Lxc;	rc	fontRenderer
+	f	Lnet/minecraft/client/Minecraft;	sd	mc
+	f	I	sQ	width
+	f	I	sR	height
+	f	Z	tE	allowUserInput
+	f	Ljava/util/List;	tG	controlList
+	f	Ljy;	tH	selectedButton
+	m	(IIF)V	a	drawScreen
+	m	(Ljy;)V	a	actionPerformed
+	m	(I)V	av	drawWorldBackground
+	m	(I)V	aw	drawBackground
+	m	(CI)V	b	keyTyped
+	m	()V	bn	initGui
+	m	(Lnet/minecraft/client/Minecraft;II)V	e	setWorldAndResolution
+	m	()V	ec	updateScreen
+	m	()V	ed	onGuiClosed
+	m	()V	ee	drawDefaultBackground
+	m	()Z	ef	doesGuiPauseGame
+	m	(III)V	n	mouseClicked
+	m	(III)V	o	mouseReleased
+c	km	net/minecraft/src/GuiSlot
+	m	(IIIILxx;)V	a	drawSlot
+c	net/minecraft/client/a	net/minecraft/src/ChunkProviderClient
+	f	Lba;	qB	chunkListing
+c	net/minecraft/client/h	net/minecraft/client/Session
+	f	Ljava/lang/String;	rP	username
+c	net/minecraft/client/Minecraft	net/minecraft/client/Minecraft
+	f	Lnet/minecraft/client/Minecraft;	qI	theMinecraft
+	f	Laau;	qK	timer
+	f	Ljn;	qO	playerController
+	f	I	qP	displayWidth
+	f	I	qQ	displayHeight
+	f	Latj;	qR	theWorld
+	f	Lzh;	qS	renderGlobal
+	f	Ladf;	qW	thePlayer
+	f	Lacv;	qX	renderViewEntity
+	f	Lrh;	rb	renderEngine
+	f	Lxc;	rc	fontRendererUIngame
+	f	Lkh;	rf	currentScreen
+	f	Lyy;	rh	entityRenderer
+	f	Lkd;	rj	ingameGUI
+	f	Z	rk	skipRenderWorld
+	f	Lasw;	rl	objectMouseOver
+	f	Lzz;	rm	gameSettings
+	m	(Lkh;)V	a	displayGuiScreen
+		p	1	kh	settedScreen
+	m	()V	cT	shutdown
+c	ns	net/minecraft/src/GuiMainMenu
+c	ny	net/minecraft/src/GuiScreenIntermediate
+c	nz	net/minecraft/src/GuiSelectWorld
+c	oa	net/minecraft/src/GuiWorldSlot
+c	ok	net/minecraft/src/GuiChat
+c	ol	net/minecraft/src/ImprovedChatUClass1
+	m	(Ljava/lang/String;)V	at	sendStringU
+c	ra	net/minecraft/src/ICamera
+c	rf	net/minecraft/src/RuBetaUGraphicsWrapper
+	f	Z	Et	isAppleSilicon
+	m	(I)V	bj	enableBit
+	m	(I)V	bk	disableBit
+	m	(I)V	bm	bindTexture
+	m	(I)I	bn	getBitLocation
+c	rh	net/minecraft/src/RenderEngine
+	f	Ljava/util/HashMap;	Fd	textureMap
+	f	Ljava/nio/IntBuffer;	yN	singleIntBuffer
+	m	(Ljava/lang/String;)I	aK	getTexture
+	m	(Ljava/awt/image/BufferedImage;I)V	b	setupTexture
+	m	(I)V	br	bindTexture
+c	rj	net/minecraft/src/RenderManager
+	f	D	FA	field_1222_l
+	f	D	FB	field_1221_m
+	f	D	FC	field_1220_n
+	f	Lrj;	Fs	instance
+	f	D	Ft	renderPosX
+	f	D	Fu	renderPosY
+	f	D	Fv	renderPosZ
+c	rr	net/minecraft/src/RenderBlocks
+	f	Lxu;	IO	tessellator
+c	xc	net/minecraft/src/FontRenderer
+	m	(Ljava/lang/String;III)I	a	drawStringWithShadow
+	m	(Ljava/lang/String;)I	aU	getStringWidth
+c	xu	net/minecraft/src/TessellatorParent
+	m	(DDDDD)V	a	addVertexWithUV
+	m	()V	ab	reset
+	m	(FFFF)V	b	setColorRGBA_F
+	m	(I)V	bM	startDrawing
+	m	(I)V	bN	setColorOpaque_I
+	m	(DD)V	c	setTextureUV
+	m	(DDD)V	d	addVertex
+	m	()V	iH	startDrawingQuads
+	m	()V	iI	draw
+	m	(FFF)V	j	setColorOpaque_F
+	m	(IIII)V	t	setColorRGBA
+	m	(III)V	u	setColorOpaque
+c	xx	net/minecraft/src/Tessellator
+	f	Lxx;	PD	instance
+	f	Z	PT	isDrawing
+c	yy	net/minecraft/src/EntityRenderer
+	f	Lnet/minecraft/client/Minecraft;	sd	mc
+	m	(FZ)F	a	getFOVModifier
+	m	(F)V	F	getMouseOver
+	m	()V	iW	updateWorldLightLevels
+	m	(F)V	J	updateCameraAndRender
+c	zb	zb
+	m	()V	jc	updateAllRenderers
+c	zh	net/minecraft/src/RenderGlobal
+	m	(Lasy;Lra;F)V	a	renderEntities
+	m	()V	ju	loadRenderers
+c	zj	net/minecraft/src/RenderGlobalUClass2
+c	zr	net/minecraft/src/RenderGlobalUClass3
+c	zw	net/minecraft/src/RenderGlobalUMcMain
+c	zz	net/minecraft/src/GameSettings
+	f	Lnet/minecraft/client/Minecraft;	sd	mc
+	f	[Laab;	VC	keyBindings
+	m	()V	iW	updateWorldLightLevels
